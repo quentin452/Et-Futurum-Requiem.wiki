@@ -1,0 +1,1 @@
+-removed spawnEvent to fix https://github.com/quentin452/privates-minecraft-modpack/issues/547

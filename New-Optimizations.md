@@ -1,1 +1,3 @@
-- Patch naturalSpawnEvent performances 
+-Patch naturalSpawnEvent performances 
+
+-Try optimizing BiomeCacheNether
